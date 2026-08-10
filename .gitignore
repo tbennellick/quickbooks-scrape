@@ -1,0 +1,9 @@
+browser_state.json
+receipts/
+__pycache__/
+*.pyc
+.venv/
+.env
+tokens.json
+.idea/
+*.egg-info/
